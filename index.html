@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diccionario Funko</title> 
+  <link rel="stylesheet" href="final.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">Funko Pop</h1>
+    <input type="text" class="search" placeholder="Buscar">
+    <button id="loginBtn" class="btn login" onclick="changeLogin(this)">Login</button>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <div class="word-header">
+        <h2>Loki Funko</h2>
+        <p><em>Sustantivo, figura de vinilo estilizada de acuerdo al personaje "Loki" de MARVEL.</em></p>
+        <p><strong>Plural:</strong> Loki Funkos</p>
+      </div>
+      <p class="definition-text">
+        Hijo adoptivo de 
+        <a href="#">Odín</a> y hermano de  
+        <a href="#">Thor</a>, a menudo conspira para apoderarse del trono de 
+        <a href="#">Asgard</a>.
+      </p>
+      <button id="miBoton" class="btn like" onclick="likeAlert('Ninja')"><p id="contador">0 likes</p></button>
+      
+    </section>
+
+    <section class="card">
+      <div class="word-header">
+        <h2>SpiderMan Funko</h2>
+        <p><em>Sustantivo, figura de vinilo estilizada de acuerdo al personaje "SpiderMan" de MARVEL.</em></p>
+        <p><strong>Plural:</strong> SpiderMan Funkos</p>
+      </div>
+      <p class="definition-text">
+        Adolescente que fué mordido por una araña mutada genéticamente, la cual le da cualidades de la misma, pudiendo incluso producir su propia 
+        <a href="#">telaraña</a>.
+      </p>
+      <button id="miBoton1" class="btn like" onclick="likeAlert('Ninja')"><p id="contador1">0 likes</p></button>
+    </section>
+
+    <aside class="definition-box">
+      <p><strong>Funko Pop</strong> es definido por <strong>TI</strong></p>
+      <button class="btn add" onclick="removeButton(this)">Add Definition</button>
+    </aside>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Funko Pop. All rights reserved.</p>
+  </footer>
+
+  <script src="final.js"></script>
+</body>
+</html>
